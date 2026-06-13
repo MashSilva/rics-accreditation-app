@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+
+# Sitemap (add real sitemap URL when published)
+# Sitemap: https://yourdomain.com/sitemap.xml
